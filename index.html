@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>儿童打字练习</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="top-message">
+            <h2>为我最爱的儿子王梓拓设计 💖</h2>
+            <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=cute%20animated%20heart%20gif%20floating%20with%20sparkles%20pink%20and%20red%20colors&image_size=square_hd" alt="爱心" class="heart-gif">
+        </div>
+        <header>
+            <h1>🚀 打字小英雄 🚀</h1>
+            <p>一起来练习打字吧！</p>
+        </header>
+        
+        <main>
+            <section class="game-section">
+                <div class="level-selector">
+                    <h2>选择难度</h2>
+                    <div class="levels">
+                        <button class="level-btn active" data-level="easy">简单 👶</button>
+                        <button class="level-btn" data-level="medium">中等 👦</button>
+                        <button class="level-btn" data-level="hard">困难 🧑</button>
+                    </div>
+                </div>
+                
+                <div class="text-display">
+                    <h2>请输入以下文字</h2>
+                    <p id="target-text">点击开始按钮开始练习！</p>
+                </div>
+                
+                <div class="input-section">
+                    <input type="text" id="user-input" placeholder="在这里输入..." disabled>
+                    <div class="hint">按回车键或点击下一步按钮进入下一题</div>
+                    <div class="buttons">
+                        <button id="start-btn">开始练习</button>
+                        <button id="next-btn" disabled>下一步</button>
+                        <button id="reset-btn" disabled>重新开始</button>
+                    </div>
+                </div>
+                
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="label">时间:</span>
+                        <span id="time">0s</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="label">正确率:</span>
+                        <span id="accuracy">0%</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="label">速度:</span>
+                        <span id="speed">0 WPM</span>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="feedback" id="feedback">
+                <div class="feedback-content">
+                    <h2 id="feedback-title">练习完成！</h2>
+                    <p id="feedback-message">你做得很棒！</p>
+                    <button id="feedback-btn">再来一次</button>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>为我最爱的儿子制作 💖</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
